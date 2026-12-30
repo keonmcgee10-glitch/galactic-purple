@@ -364,7 +364,7 @@ body {
   --face-button-color-pressed: hsl(255, 90%, 85%);
   --face-button-text-color: #aaa;
   --misc-button-color: #222;
-  --misc-button-color-pressed: #888;
+  --misc-button-color-pressed: #FFF;
 }
 
 /*# sourceMappingURL=galactic-purple.css.map */
