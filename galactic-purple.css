@@ -1,0 +1,370 @@
+@charset "UTF-8";
+@font-face {
+  font-family: "ds5-symbols";
+  src: url("symbols.eot?39367924#iefix") format("embedded-opentype"), url("symbols.woff2?39367924") format("woff2"), url("symbols.woff?39367924") format("woff"), url("symbols.ttf?39367924") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+[class^=icon-]:before, [class*=" icon-"]:before {
+  font-family: "ds5-symbols";
+  font-style: normal;
+  font-weight: normal;
+  speak: never;
+  display: inline-block;
+  text-decoration: inherit;
+  width: 1em;
+  margin-right: 0.2em;
+  text-align: center;
+  /* opacity: .8; */
+  /* For safety - reset parent styles, that can break glyph codes*/
+  font-variant: normal;
+  text-transform: none;
+  /* fix buttons height, for twitter bootstrap */
+  line-height: 1em;
+  /* Animation center compensation - margins should be symmetric */
+  /* remove if not needed */
+  margin-left: 0.2em;
+  /* you can be more comfortable with increased icons size */
+  /* font-size: 120%; */
+  /* Font smoothing. That was taken from TWBS */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* Uncomment for 3D effect */
+  /* text-shadow: 1px 1px 1px rgba(127, 127, 127, 0.3); */
+}
+
+.icon-ps5-square:before {
+  content: "\e800";
+} /* '' */
+.icon-ps5-triangle:before {
+  content: "\e801";
+} /* '' */
+.icon-ps5-circle:before {
+  content: "\e802";
+} /* '' */
+.icon-ps5-cross:before {
+  content: "\e803";
+} /* '' */
+.icon-down-dir:before {
+  content: "\e804";
+} /* '' */
+.icon-up-dir:before {
+  content: "\e805";
+} /* '' */
+.icon-left-dir:before {
+  content: "\e806";
+} /* '' */
+.icon-right-dir:before {
+  content: "\e807";
+} /* '' */
+:root {
+  --face-button-text-color: #aaa;
+  --misc-button-color: #222;
+  --misc-button-color-pressed: #888;
+  --misc-button-font-color: #555;
+}
+
+body {
+  background-color: rgba(0, 0, 0, 0);
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.controller.ds4 {
+  background: var(--controller-img);
+  width: 749px;
+  height: 625px;
+  margin-left: 0;
+  margin-top: 0;
+}
+
+.ds4 .dpad .button, .ds4 .dpad .face, .ds4 .abxy .button, .ds4 .abxy .face {
+  mask: url(elements.svg) 0 0/722px 402px;
+  background: var(--face-button-color);
+  color: var(--face-button-text-color);
+  box-sizing: border-box;
+}
+.ds4 .dpad .button:before, .ds4 .dpad .face:before, .ds4 .abxy .button:before, .ds4 .abxy .face:before {
+  font-family: "ds5-symbols";
+  font-style: normal;
+  font-weight: normal;
+  speak: never;
+  display: inline-block;
+  text-decoration: inherit;
+  width: 1em;
+  margin-right: 0.2em;
+  text-align: center;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1em;
+  margin-left: 0.2em;
+  /* font-size: 120%; */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-shadow: 1px 1px 1px rgba(127, 127, 127, 0.3);
+}
+.ds4 .dpad .button.pressed, .ds4 .dpad .face.pressed, .ds4 .abxy .button.pressed, .ds4 .abxy .face.pressed {
+  background: var(--face-button-color-pressed);
+}
+.ds4 .dpad {
+  position: absolute;
+  width: 118px;
+  height: 118px;
+  top: 176px;
+  left: 89.625px;
+}
+.ds4 .dpad .face {
+  border-radius: 8px;
+  font-size: 21px;
+}
+.ds4 .dpad .face.up, .ds4 .dpad .face.down {
+  width: 40.359px;
+  height: 49.52px;
+  left: 39px;
+  text-align: center;
+}
+.ds4 .dpad .face.left, .ds4 .dpad .face.right {
+  width: 49.52px;
+  height: 40.359px;
+  line-height: 40.359px;
+  top: 39px;
+}
+.ds4 .dpad .face.up {
+  top: 0;
+  mask-position: -116.748px -200.165px;
+  padding-top: 3px;
+}
+.ds4 .dpad .face.up:before {
+  content: "\e805";
+}
+.ds4 .dpad .face.down {
+  bottom: 0px;
+  mask-position: -116.759px -268.354px;
+  padding-top: 24px;
+}
+.ds4 .dpad .face.down:before {
+  content: "\e804";
+}
+.ds4 .dpad .face.left {
+  left: 0;
+  mask-position: -78.078px -238.845px;
+}
+.ds4 .dpad .face.left:before {
+  content: "\e806";
+}
+.ds4 .dpad .face.right {
+  right: 0;
+  mask-position: -146.263px -239.084px;
+  text-align: right;
+}
+.ds4 .dpad .face.right:before {
+  content: "\e807";
+}
+.ds4 .abxy {
+  width: 154px;
+  height: 154px;
+  left: 522px;
+  top: 158px;
+  filter: drop-shadow(0px 0px 2px #000);
+}
+.ds4 .abxy .button {
+  width: 47.627px;
+  height: 47.627px;
+  line-height: 47.627px;
+  text-align: center;
+  font-size: 26px;
+}
+.ds4 .abxy .button.a, .ds4 .abxy .button.y {
+  left: 53px;
+}
+.ds4 .abxy .button.b, .ds4 .abxy .button.x {
+  top: 53px;
+}
+.ds4 .abxy .button.a {
+  mask-position: -560.57px -287.885px;
+  bottom: 0px;
+}
+.ds4 .abxy .button.a:before {
+  content: "\e803";
+}
+.ds4 .abxy .button.b {
+  mask-position: -613.409px -235.061px;
+  right: 0px;
+  font-size: 32px;
+}
+.ds4 .abxy .button.b:before {
+  content: "\e802";
+}
+.ds4 .abxy .button.x {
+  mask-position: -507.737px -235.061px;
+  left: 0px;
+}
+.ds4 .abxy .button.x:before {
+  content: "\e800";
+}
+.ds4 .abxy .button.y {
+  mask-position: -560.57px -182.222px;
+  top: 0px;
+  line-height: 40px;
+}
+.ds4 .abxy .button.y:before {
+  content: "\e801";
+}
+.ds4 .sticks {
+  width: 336px;
+  height: 84.548px;
+  left: 216px;
+  top: 291.5px;
+}
+.ds4 .sticks .stick {
+  background: url(elements.svg) 0 0/722px 402px;
+  width: 84.548px;
+  height: 84.548px;
+  top: 0;
+}
+.ds4 .sticks .stick.left {
+  background-position: -203.543px -314.446px;
+  left: 0;
+}
+.ds4 .sticks .stick.right {
+  background-position: -433.593px -314.446px;
+  right: 0;
+}
+.ds4 .sticks .stick.pressed {
+  filter: brightness(2);
+}
+.ds4 .arrows {
+  left: 195px;
+  top: 140px;
+  width: 358px;
+  height: 32.869px;
+}
+.ds4 .arrows .back, .ds4 .arrows .start {
+  mask: url(elements.svg) 0 0/722px 402px;
+  background: var(--face-button-color);
+  width: 20.046px;
+  height: 32.869px;
+  opacity: 1;
+}
+.ds4 .arrows .back.pressed, .ds4 .arrows .start.pressed {
+  background: var(--face-button-color-pressed);
+}
+.ds4 .arrows .back {
+  mask-position: -183.089px -163.736px;
+}
+.ds4 .arrows .start {
+  float: right;
+  mask-position: -518.843px -163.736px;
+}
+.ds4 .bumpers {
+  width: 544px;
+  height: 36px;
+  left: 102px;
+  top: 96px;
+}
+.ds4 .bumpers .bumper {
+  mask: url(elements.svg) 0 0/722px 402px;
+  background: var(--misc-button-color);
+  width: 96.343px;
+  height: 33.325px;
+  opacity: 1;
+}
+.ds4 .bumpers .bumper.left {
+  mask-position: -89.087px -121.73px;
+}
+.ds4 .bumpers .bumper.right {
+  mask-position: -536.547px -121.73px;
+  transform: none;
+}
+.ds4 .bumpers .bumper.pressed {
+  background: var(--misc-button-color-pressed);
+}
+.ds4 .triggers {
+  width: 555px;
+  height: 97.328px;
+  left: 96px;
+  top: -3px;
+  position: relative;
+}
+.ds4 .triggers .trigger, .ds4 .triggers .trigger-button {
+  width: 105.403px;
+  height: 97.332px;
+  opacity: 1;
+  mask: url(elements.svg) 0 0/722px 402px;
+  display: block;
+  position: absolute;
+  top: 0;
+}
+.ds4 .triggers .trigger:before, .ds4 .triggers .trigger-button:before {
+  bottom: 8px;
+  font-size: 28px;
+  color: var(--misc-button-font-color);
+  position: absolute;
+}
+.ds4 .triggers .trigger.left, .ds4 .triggers .trigger-button.left {
+  mask-position: -77.272px -3px;
+  left: 0;
+}
+.ds4 .triggers .trigger.left:before, .ds4 .triggers .trigger-button.left:before {
+  content: "L2";
+  right: 12px;
+}
+.ds4 .triggers .trigger.right, .ds4 .triggers .trigger-button.right {
+  mask-position: -543.307px -3px;
+  transform: rotateY(0);
+  right: 0;
+}
+.ds4 .triggers .trigger.right:before, .ds4 .triggers .trigger-button.right:before {
+  content: "R2";
+  left: 12px;
+}
+.ds4 .triggers .trigger-button {
+  z-index: 1;
+  background: var(--misc-button-color);
+}
+.ds4 .triggers .trigger-button.pressed {
+  background: var(--misc-button-color-pressed);
+}
+.ds4 .triggers .trigger {
+  z-index: 2;
+  display: none;
+  background: var(--misc-button-color-pressed);
+}
+.ds4 .touchpad {
+  width: 285.642px;
+  height: 155.304px;
+  position: absolute;
+  left: 231px;
+  top: 103px;
+  mask: url(elements.svg) -218.166px -127.196px/722px 402px;
+  background: var(--face-button-color);
+}
+.ds4 .touchpad.pressed {
+  background: var(--face-button-color-pressed);
+}
+.ds4 .meta {
+  width: 46.016px;
+  height: 35.498px;
+  mask: url(elements.svg) -337.732px -333.475px/722px 402px;
+  position: absolute;
+  left: 350px;
+  top: 310px;
+  background: var(--misc-button-color);
+}
+.ds4 .meta.pressed {
+  background: var(--misc-button-color-pressed);
+}
+.ds4 .quadrant, .ds4 .fstick, .ds4 .wheels {
+  display: none;
+}
+
+:root {
+  --controller-img: url(galactic-purple-layout.png);
+  --face-button-color: hsl(255, 55%, 41%);
+  --face-button-color-pressed: hsl(255, 55%, 55%);
+  --face-button-text-color: #aaa;
+  --misc-button-color: #222;
+  --misc-button-color-pressed: #888;
+}
+
+/*# sourceMappingURL=galactic-purple.css.map */
